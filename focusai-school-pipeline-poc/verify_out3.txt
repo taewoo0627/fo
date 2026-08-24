@@ -1,0 +1,52 @@
+settings 설정
+
+.env에 저장된 값을 자동으로 불러옵니다. 필요하면 아래에서 직접 덮어쓸 수 있어요.
+
+대상 학교명
+
+SCHOOLINFO_API_KEY
+
+visibility
+
+Track B LLM 공급자
+
+GEMINI_API_KEY
+
+visibility
+
+ANTHROPIC_API_KEY
+
+visibility
+
+CAPTCHA를 이 화면에서 직접 풀기
+
+rocket_launch 실행
+
+save 저장만 하기
+
+hourglass_top
+
+실행 중...
+
+Deploy
+school FocusAI School-Info Pipeline
+
+진성고등학교 데이터 수집 결과를 확인하고, 필요하면 여기서 다시 실행하세요.
+
+keyboard_arrow_down
+
+실행 로그
+
+로그 없음
+
+통합 데이터
+
+Track A 정량
+
+Track B 정성
+
+학업성취(웹)
+
+다운로드 파일
+
+수동검토 대기열

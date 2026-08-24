@@ -1,0 +1,11 @@
+2026-08-20 15:05:46 [INFO] ============================================================
+2026-08-20 15:05:46 [INFO] FocusAI School-Info Zero-Touch Pipeline PoC 시작 - 대상: 진성고등학교
+2026-08-20 15:05:46 [INFO] ============================================================
+2026-08-20 15:15:00 [INFO] [CAPTCHA] 사람이 직접 해결함 (1번째 시도): 교과별 학업성취 사항
+2026-08-20 15:55:09 [WARNING] [텍스트추출] hwp5html이 2400초 내 끝나지 않음 (2026학년도 진성고등학교 1학기 교수·학습 평가 계획(5.26).hwp) → hwp5txt로 폴백
+2026-08-20 15:55:09 [WARNING] [텍스트추출] hwp5html 실패/미설치 → hwp5txt(표 내용 누락 가능)로 폴백: 2026학년도 진성고등학교 1학기 교수·학습 평가 계획(5.26).hwp
+2026-08-20 15:55:43 [ERROR] ANTHROPIC_API_KEY 미설정 → LLM 정형화 단계를 건너뜁니다.
+2026-08-20 15:57:15 [ERROR] ANTHROPIC_API_KEY 미설정 → LLM 정형화 단계를 건너뜁니다.
+2026-08-20 15:57:15 [INFO] 엑셀 저장 완료: C:\Users\A\focusai-school-pipeline-poc\focusai_school_data_poc.xlsx
+2026-08-20 15:57:15 [INFO] 실행 완료 - 성공 6 / 실패 0 / 수동검토대기 0
+2026-08-20 15:57:15 [INFO] 결과 파일: C:\Users\A\focusai-school-pipeline-poc\focusai_school_data_poc.xlsx
